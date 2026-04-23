@@ -1,0 +1,23 @@
+# Apollo/runtime artifacts
+*.record
+*.record.*
+*.log
+*.INFO.*
+*.WARNING.*
+*.ERROR.*
+*.csv
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Experiment outputs
+outputs/
+metrics/
+logs/
+records_clean/
+records_faulted/
+records_poisoned/
+localization_demo/

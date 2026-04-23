@@ -1,0 +1,2 @@
+# The scripts run inside an Apollo container and depend on Apollo Cyber RT Python bindings.
+# No pip-only dependency is required for the bundled scripts.
